@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Task Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📝 Smart Task Analyzer</h1>
+        <p>Analyze and prioritize your tasks intelligently</p>
+    </header>
+
+    <main>
+        
+        <section class="card">
+            <h2>Add a Task</h2>
+            <form id="singleTaskForm">
+                <input type="text" name="title" placeholder="Task Title" required>
+                <input type="date" name="due_date" required>
+                <input type="number" name="importance" min="1" max="10" placeholder="Importance (1-10)" required>
+                <input type="number" name="estimated_hours" min="1" placeholder="Estimated Hours" required>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        
+        <section class="card">
+            <h2>Bulk Task Input</h2>
+            <textarea id="bulkTasks" rows="6" placeholder='Paste JSON array of tasks here'></textarea>
+            <button id="analyzeBulk">Analyze Tasks</button>
+        
+        </section>
+        <select id="sortOptions" style="margin-bottom: 1rem; padding: 0.6rem; border-radius:6px; border:1px solid #ccc; width:100%;">
+        <option value="default">Sort By</option>
+        <option value="score-high">Score (High → Low)</option>
+        <option value="score-low">Score (Low → High)</option>
+        <option value="importance-high">Importance (High → Low)</option>
+        <option value="importance-low">Importance (Low → High)</option>
+        <option value="due-soon">Deadline (Soonest First)</option>
+        <option value="due-late">Deadline (Latest First)</option>
+        <option value="a-z">A → Z</option>
+        <option value="z-a">Z → A</option>
+        </select>
+
+        
+        <section class="card">
+            <h2>Top Suggested Tasks</h2>
+            <button id="getSuggestions">Suggest Top Tasks</button>
+            <ul id="suggestionsList" class="task-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Smart Task Analyzer &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

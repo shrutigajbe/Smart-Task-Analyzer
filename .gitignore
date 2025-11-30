@@ -1,0 +1,53 @@
+# ---- Python ----
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+
+# ---- Django ----
+db.sqlite3
+/media/
+staticfiles/
+static/
+
+# Local settings
+*.log
+*.pot
+*.pyc
+*.sqlite3
+.DS_Store
+
+# ---- FAISS / Embeddings ----
+*.index
+*.faiss
+*.bin
+*.pt
+*.npy
+
+# ---- Node / Frontend (if npm is used later) ----
+node_modules/
+package-lock.json
+
+# ---- VS Code ----
+.vscode/
+.settings/
+
+# ---- OS / Misc ----
+Thumbs.db
+.DS_Store
+.idea/
+*.swp
+
+# ---- Environment ----
+.env
+.env.*
